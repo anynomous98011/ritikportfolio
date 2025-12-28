@@ -1,0 +1,16 @@
+{
+  "placeholderImages": [
+    {
+      "id": "profile",
+      "description": "Profile picture of Ritik Kumar",
+      "imageUrl": "/images/profile.jpg",
+      "imageHint": "male portrait"
+    },
+    {
+      "id": "cvc_project",
+      "description": "Preview of the CVC project",
+      "imageUrl": "https://images.unsplash.com/photo-1595916926547-f96229033d3c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHx0ZWNoJTIwZGFzaGJvYXJkfGVufDB8fHx8MTc2Mzk5MTM4NXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "tech dashboard"
+    }
+  ]
+}

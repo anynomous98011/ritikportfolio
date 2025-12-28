@@ -1,0 +1,94 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 16%;
+    --foreground: 180 100% 94%;
+
+    --card: 0 0% 20%;
+    --card-foreground: 180 100% 94%;
+
+    --popover: 0 0% 16%;
+    --popover-foreground: 180 100% 94%;
+
+    --primary: 24 100% 65%;
+    --primary-foreground: 0 0% 10%;
+    
+    --secondary: 0 0% 25%;
+    --secondary-foreground: 180 100% 94%;
+
+    --muted: 0 0% 25%;
+    --muted-foreground: 180 100% 80%;
+
+    --accent: 24 100% 65%;
+    --accent-foreground: 0 0% 10%;
+
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 98%;
+
+    --border: 24 10% 40%;
+    --input: 24 10% 40%;
+    --ring: 24 100% 65%;
+    
+    --radius: 0.5rem;
+  }
+ 
+  .dark {
+    --background: 0 0% 16%;
+    --foreground: 180 100% 94%;
+
+    --card: 0 0% 20%;
+    --card-foreground: 180 100% 94%;
+
+    --popover: 0 0% 16%;
+    --popover-foreground: 180 100% 94%;
+
+    --primary: 24 100% 65%;
+    --primary-foreground: 0 0% 10%;
+    
+    --secondary: 0 0% 25%;
+    --secondary-foreground: 180 100% 94%;
+
+    --muted: 0 0% 25%;
+    --muted-foreground: 180 100% 80%;
+
+    --accent: 24 100% 65%;
+    --accent-foreground: 0 0% 10%;
+
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 98%;
+
+    --border: 24 10% 40%;
+    --input: 24 10% 40%;
+    --ring: 24 100% 65%;
+  }
+}
+ 
+@layer base {
+  * {
+    @apply border-border;
+  }
+  html {
+    @apply scroll-smooth;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-headline;
+  }
+}
+
+@layer utilities {
+  .glass-card {
+    @apply bg-card/10 backdrop-blur-lg border border-white/10 rounded-xl shadow-lg;
+  }
+  .glow-on-hover {
+    @apply transition-all duration-300;
+  }
+  .glow-on-hover:hover {
+    @apply shadow-[0_0_15px_5px] shadow-primary/30;
+  }
+}
