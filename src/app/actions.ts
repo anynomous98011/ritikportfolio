@@ -1,4 +1,3 @@
-"use server";
 import { z } from "zod";
 
 const contactSchema = z.object({

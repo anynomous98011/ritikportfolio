@@ -4,7 +4,9 @@
   "private": true,
   "scripts": {
     "dev": "next dev --turbopack",
-    "build": "NODE_ENV=production next build",
+    "build": "set NODE_ENV=production && next build",
+    "export": "next export",
+    "build:export": "set NODE_ENV=production && next build && next export",
     "start": "next start",
     "lint": "next lint",
     "typecheck": "tsc --noEmit"
