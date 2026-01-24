@@ -15,7 +15,7 @@ export function Projects() {
 
   return (
     <>
-      <SectionTitle>Projects</SectionTitle>
+      <SectionTitle title="Projects" subtitle="Showcasing my latest work and projects" />
       <Card className="glass-card overflow-hidden">
         <div className="grid md:grid-cols-2">
           <div className="p-6 md:p-8">

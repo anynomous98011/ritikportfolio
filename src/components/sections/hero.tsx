@@ -10,9 +10,16 @@ import { placeholderImages } from '@/lib/placeholder-images';
 // explicit public image path for the profile photo
 const PROFILE_IMAGE_URL = '/images/profile.jpg';
 import { Button } from '@/components/ui/button';
-import { Download } from 'lucide-react';
+import { Download, Github, Linkedin, Twitter, Mail } from 'lucide-react';
 import { useEffect, useState } from 'react';
 import { AnimatePresence } from 'framer-motion';
+
+const iconMap = {
+  github: Github,
+  linkedin: Linkedin,
+  twitter: Twitter,
+  mail: Mail,
+};
 
 
 const AnimatedTitles = () => {
@@ -111,13 +118,16 @@ export function Hero() {
           transition={{ delay: 1, duration: 0.5 }}
           className="mt-8 flex space-x-4"
         >
-          {socialLinks.slice(0, 2).map((social) => (
-            <Button key={social.name} variant="ghost" size="icon" asChild className="hover:text-primary transition-colors">
-              <a href={social.url} target="_blank" rel="noopener noreferrer" aria-label={social.name}>
-                <social.icon className="h-6 w-6" />
-              </a>
-            </Button>
-          ))}
+          {socialLinks.slice(0, 2).map((social) => {
+            const IconComponent = iconMap[social.icon as keyof typeof iconMap];
+            return (
+              <Button key={social.name} variant="ghost" size="icon" asChild className="hover:text-primary transition-colors">
+                <a href={social.url} target="_blank" rel="noopener noreferrer" aria-label={social.name}>
+                  {IconComponent && <IconComponent className="h-6 w-6" />}
+                </a>
+              </Button>
+            );
+          })}
         </motion.div>
       </div>
     </section>
